@@ -41,11 +41,11 @@
 
 <p align="center">
   <img 
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=AbeAzka&show_icons=true&theme=tokyonight" 
+    src="https://readme-stats-github.pages.dev/api?username=AbeAzka&theme=shadow" 
     height="180em" 
   />
   <img 
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AbeAzka&layout=compact&theme=tokyonight" 
+    src="https://readme-stats-github.pages.dev/api/top-langs?username=AbeAzka&theme=shadow" 
     height="180em" 
   />
 </p>
@@ -56,7 +56,7 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbeAzka&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbeAzka&theme=shades-of-purple&hide_border=true" />
 </p>
 
 ---
